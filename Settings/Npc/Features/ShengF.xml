@@ -1,0 +1,84 @@
+<FeatureDefs><List>
+
+	<Feature Name="YingEr" Type="Backstory">
+		<DisplayName>**Trẻ Sơ Sinh** (Kẻ Ăn Bám Quyền Lực Nhất)</DisplayName>
+		<Desc>Cái cục nợ này còn chưa lớn. Tuy nó là Na Tra, nhưng *xin lỗi* **không làm được việc gì đâu** (Chỉ biết khóc và ăn). Đúng nghĩa "thân làm con sen" cho nó.</Desc>
+		<HideInUI>-1</HideInUI>
+		<ModifierDef>
+		<Close>
+			<li>YingEr</li>
+		</Close>
+			<Properties>
+				<li Name="SpeedOfMindStateCoefficient" AddP="-5"/> <li Name="MoveSpeed" AddV="-2"/> <li Name="MindStateBaseValue" AddV="-30"/> <li Name="DeepPracticeSpeedSpecialCoefficient" AddP="-8"/> </Properties>
+			<BanJobs>
+				<li>Xiulian</li> <li>OutFire</li> <li>Treat</li> <li>Cooking</li> <li>Build</li> <li>Hunting</li> <li>Plant</li> <li>Mine</li> <li>Cutoff</li> <li>Sew</li> <li>Smithing</li> <li>Handwork</li> <li>Clean</li> </BanJobs>
+			<Moods>
+				<li>QiMiao</li> </Moods>
+		</ModifierDef>
+	</Feature> 
+
+	<Feature Name="HaiTong" Type="Backstory">
+		<DisplayName>**Trẻ Con** (Tác Giả Của Vạn Câu Hỏi "Tại Sao?")</DisplayName>
+		<Desc>Thằng nhóc/con bé này còn bé, nhớ là phải **giao việc đến chết thì thôi** (theo lời mô tả gốc). Tò mò, hiếu động, **không làm được việc nặng** (vì còn bận chơi).</Desc>
+		<HideInUI>-1</HideInUI>
+		<ModifierDef>
+		<Close>
+			<li>HaiTong</li>
+		</Close>
+			<Properties>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="-3"/> <li Name="SpeedOfMindStateCoefficient" AddP="-3"/> <li Name="MindStateBaseValue" AddV="-15"/> </Properties>
+			<BanJobs>
+				<li>Handwork</li> <li>Mine</li> <li>Build</li> <li>OutFire</li> </BanJobs>
+			<Moods>
+				<li>HaoQi</li> </Moods>
+		</ModifierDef>
+	</Feature> 
+
+	<Feature Name="ShaoNian" Type="Backstory">
+		<DisplayName>**Thiếu Niên** (Tấm Chiếu Mới Đầy Mộng Mơ)</DisplayName>
+		<Desc>Đứa trẻ năm nào giờ đã lớn, đang cố gắng tiến lên theo lý tưởng của mình. Cơ mà **tâm lý vẫn chưa vững vàng lắm** (Hay nổi loạn).</Desc>
+		<HideInUI>-1</HideInUI>
+		<ModifierDef>
+		<Close>
+			<li>ShaoNian</li>
+		</Close>
+			<Properties>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="-1"/> <li Name="SpeedOfMindStateCoefficient" AddP="1"/> <li Name="MindStateBaseValue" AddV="-5"/> </Properties>
+			<Moods>
+				<li>MengXiang</li> </Moods>
+		</ModifierDef>
+	</Feature>
+
+	<Feature Name="YunFu" Type="Backstory">
+		<DisplayName>**Bà Bầu** (Siêu Phẩm Sắp Ra Mắt)</DisplayName>
+		<Desc>Người sắp làm mẹ này đang **cực kỳ phấn khích** và chờ đợi sinh linh bé bỏng. **Tạm thời không được làm việc nặng** (Vì mang bầu đã là việc nặng nhất rồi!).</Desc>
+		<HideInUI>-1</HideInUI>
+		<ModifierDef>
+		<Close>
+			<li>YunFu</li>
+		</Close>
+			<Properties>
+				<li Name="MoveSpeed" AddV="-1"/> <li Name="DeepPracticeSpeedSpecialCoefficient" AddP="-1"/> <li Name="MindStateBaseValue" AddV="-25"/> </Properties>
+			<BanJobs>
+				<li>Handwork</li> <li>Mine</li> <li>Build</li> <li>OutFire</li> </BanJobs>
+			<Moods>
+				<li>HuaiYun</li> </Moods>
+		</ModifierDef>
+	</Feature>
+
+	<Feature Name="GuEr" Type="Backstory">
+		<DisplayName>**Trẻ Mồ Côi** (Thanh Niên Bị Bỏ Rơi, Số Nhọ)</DisplayName>
+		<Desc>Sinh ra đã bị bố mẹ quẳng ra đường. May mắn được một ông lão tốt bụng nhặt về trại trẻ mồ côi, giữ được cái mạng. (Cuộc đời như một trò đùa...)</Desc>
+		<HideInUI>-1</HideInUI>
+		<ModifierDef>
+		<Close>
+			<li>GuEr</li>
+		</Close>
+			<Properties>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="-1"/> <li Name="MindStateBaseValue" AddV="-5"/> </Properties>
+			<Moods>
+				<li>MAMABABA</li> </Moods>
+		</ModifierDef>
+
+
+</List></FeatureDefs>

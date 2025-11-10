@@ -1,0 +1,11 @@
+<RelationDefs><List>
+	<Relation Name="Concubine">
+		<AutoGentrate>0</AutoGentrate>
+		<DisplayNameF>**Vợ Bé** (Hàng thứ chính)</DisplayNameF>
+		<DisplayNameM>**Chồng** (Người có vợ bé)</DisplayNameM>
+		<InCache>0</InCache>
+	</Relation>
+
+
+	
+</List></RelationDefs>

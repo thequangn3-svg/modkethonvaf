@@ -1,0 +1,22 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_HuanShou" Parent="ToolBase">
+	<ThingName>**Cờ Triệu Hồi Quái Thú Bát Hoang** (Gậy Chỉ Huy Quái Vật)</ThingName>
+	<TexPath>Spr\Building\HuanShou.png</TexPath>
+	<TexScale>1.8</TexPath>
+	<Rate>10</Rate>
+	<Desc>Tương truyền đây là lá cờ có thể **điều khiển yêu thú** tấn công (Chỉ vào đâu, quái vật đánh đó).</Desc>
+	<ElementKind>None</ElementKind>
+	<Item Kind="Equipment">
+		<BeMade>
+			<CostItems>
+				<Item name = "Item_StarEssence" count = "3"/> </CostItems>
+		</BeMade> 
+		<UseLua>world:EnterUILuaMode('Lua_CallYaoShouAtk',bind)</UseLua> </Item>
+	<Element>
+		<Kind>None</Kind>
+	</Element>
+	</ThingDef>
+
+
+</List></ThingDefs>

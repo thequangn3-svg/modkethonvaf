@@ -1,0 +1,93 @@
+<MoodDefs><List>
+
+	<Mood Name="HuaiYun">
+		<DisplayName>**Mang Thai** (Cục nợ di động)</DisplayName>
+		<Desc>Tôi cảm thấy đứa bé trong bụng đang đạp tôi, thằng nhóc nghịch ngợm này! (Mẹ nó đang phê... pha?)</Desc>
+		<StoryDesc>Không biết còn bao lâu nữa thì cái cục vàng này mới chịu chui ra!</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<Value>30</Value> <Duration>0</Duration>
+	</Mood>
+
+
+	<Mood Name="QiMiao">
+		<DisplayName>**Thế Giới** (Mắt Tròn Mắt Dẹt)</DisplayName>
+		<Desc>Ôi trời, hóa ra cái thế giới này **thú vị đến thế cơ à**! (Đúng kiểu trẻ sơ sinh mới mở mắt)</Desc>
+		<StoryDesc>Cảm thán về thế giới mình vừa chui ra!</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<Value>15</Value> <Duration>0</Duration>
+	</Mood>
+
+	<Mood Name="HaoQi">
+		<DisplayName>**Tò Mò** (Thích Sờ Tận Tay, Day Tận Mặt)</DisplayName>
+		<Desc>Mấy thứ ở đây tôi chưa dùng bao giờ hết á! (Thôi xong, chuẩn bị phá đồ)</Desc>
+		<StoryDesc>Cảm thấy tò mò với mọi thứ xung quanh! (Kẻ phá hoại tiềm năng)</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<Value>15</Value> <Duration>0</Duration>
+	</Mood>
+
+	<Mood Name="MengXiang">
+		<DisplayName>**Ước Mơ** (Tầm Nhìn Xa, Trông Rộng)</DisplayName>
+		<Desc>**Tôi muốn trở thành VUA HẢI TẶC!** (Hoặc Tiên Giới Vương!)</Desc>
+		<StoryDesc>Đã có một mục tiêu xa vời vợi!</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<Value>15</Value> <Duration>0</Duration>
+	</Mood>
+
+	<Mood Name="ZhuHe">
+		<DisplayName>**Chúc Mừng** (Ăn Cưới Ké Vui)</DisplayName>
+		<Desc>Chứng kiến đám cưới, thật sự quá hạnh phúc. Chúc họ sống với nhau đến **rụng hết tóc**!</Desc>
+		<StoryDesc>Đám cưới hoành tráng quá đi thôi!</StoryDesc>
+		<MaxStack>10</MaxStack>
+		<Value>30</Value> <Duration>5</Duration>
+	</Mood>
+
+	<Mood Name="TaoKong">
+		<DisplayName>**Bị Hút Cạn** (Hết Pin, Hết Sức)</DisplayName>
+		<Desc>Hù... Dạo này cảm giác **dinh dưỡng không đủ** (Hoặc bị 'hút' quá nhiều!)</Desc>
+		<StoryDesc>**MỆT QUÁ ĐI MẤT!!!**</StoryDesc>
+		<MaxStack>10</MaxStack>
+		<Value>-15</Value> <Duration>1</Duration>
+	</Mood>
+
+	<Mood Name="ShuFu">
+		<DisplayName>**Thoải Mái** (Lên Đỉnh Cuộc Đời)</DisplayName>
+		<Desc>Cảm thấy **đời người đã đạt đến cao trào!** (Cái này hơi nhạy cảm nha...)</Desc>
+		<StoryDesc>**SƯỚNGGGGG!!!**</StoryDesc>
+		<MaxStack>10</MaxStack>
+		<Value>30</Value> <Duration>1</Duration>
+	</Mood>
+
+	<Mood Name="BaBa">
+		<DisplayName>**Kích Động** (Lần đầu làm Cha)</DisplayName>
+		<Desc>Vợ tôi mang thai rồi! **TÔI SẮP LÀM BỐ RỒI!** (Vui quá hóa khùng)</Desc>
+		<StoryDesc>Vui không thể tả được!</StoryDesc>
+		<MaxStack>10</MaxStack>
+		<Value>30</Value> <Duration>60</Duration>
+	</Mood>
+
+	<Mood Name="DanSheng">
+		<DisplayName>**Chào Đời** (Cục Vàng Ra Lò)</DisplayName>
+		<Desc>Con tôi **cuối cùng cũng đã ra đời!!!** (Cảm ơn trời đất)</Desc>
+		<StoryDesc>Quá xúc động!</StoryDesc>
+		<MaxStack>10</MaxStack>
+		<Value>30</Value> <Duration>15</Duration>
+	</Mood>
+
+	<Mood Name="SiShou">
+		<DisplayName>**Sống Chung** (Mãi Mãi Bên Nhau)</DisplayName>
+		<Desc>Tôi sẽ sống bên nửa kia của mình **hết nửa đời còn lại!** (Đã bị trói buộc)</Desc>
+		<StoryDesc>Đầu bạc răng long!</StoryDesc>
+		<MaxStack>10</MaxStack>
+		<Value>30</Value> <Duration>0</Duration>
+	</Mood>
+
+
+	<Mood Name="MAMABABA">
+		<DisplayName>**Bị Bỏ Rơi** (Drama Tuyệt Vọng)</DisplayName>
+		<Desc>Bố mẹ tôi ở đâu? Huhu... (Đang tìm kiếm bố mẹ trên mạng)</Desc>
+		<StoryDesc>Tôi là trẻ mồ côi, huhu... (Tiếp tục khóc)</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<Value>-20</Value> <Duration>0</Duration>
+	</Mood>
+
+</List></MoodDefs>

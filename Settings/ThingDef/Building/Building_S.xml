@@ -1,0 +1,402 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Building" Name="S_XICHUANG" Parent="FurnitureBase">
+	<TexPath>Spr\Building\xichuang.png</TexPath>
+	<TexScale>0.42</TexScale>
+	<ThingName>**Giường Cưới** (Hạng Cơ Bản - Giường Đôi Tiêu Chuẩn)</ThingName>	
+	<Desc>Một chiếc giường lớn, **rất thích hợp cho cặp vợ chồng mới cưới sử dụng** (Đích thị là giường để "sản xuất").</Desc>
+	<Tags>
+		<Tag Name="Sleep" Level="2"/> <Tag Name="Practice" Level="2"/> </Tags>
+	<ShadowSize>
+		<x>1</x>
+		<y>0.3</y>
+	</ShadowSize>
+	<ColliderKind>ThrowOver</ColliderKind>
+	<Collider>
+		<Data>
+		[7,5],
+		[1,1],
+		</Data>
+		<Offset>
+			<y>-0.1</y>
+			<x>0.5</x>
+		</Offset>
+		<WorkOffset>
+			<li Index="0"  X="0.14" Y="-0.29" Z="-0.5" Ang="180"/>
+			<li Index="1"  X="-0.16" Y="-0.29" Z="-0.5" Ang="180"/>
+		</WorkOffset>
+	</Collider>
+	
+	<Building>
+		<RoomKind>BedRoom</RoomKind>
+		<IsBed>1</IsBed>
+		<OwnerCount>2</OwnerCount> <HelperClass>BuildingHelperBed</HelperClass>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<BePackage>1</BePackage>
+		<RestEffectiveness>1.5</RestEffectiveness> <PracticeEffectiveness>0.4</PracticeEffectiveness> <BeMade>
+			<WorkToMake>60</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>50</CostStuffCount>
+		</BeMade>
+		<SnowRenderData>
+			<x>2.8</x>
+			<y>3.75</y>
+			<z>1.5</z>
+		</SnowRenderData>
+	</Building>
+	</ThingDef>	
+	
+
+	<ThingDef Type="Building" Name="S_XICHUANG2" Parent="FurnitureBase">
+	<TexPath>Spr\Building\xichuang2.png</TexPath>
+	<TexScale>1</TexScale>
+	<ThingName>**Giường Cưới Cao Cấp** (Hạng VIP - Êm ái hơn)</ThingName>	
+	<Desc>Một chiếc giường lớn, **rất thích hợp cho cặp vợ chồng mới cưới sử dụng** (Giường xịn, chất lượng "sản xuất" cao hơn).</Desc>
+	<Tags>
+		<Tag Name="Sleep" Level="3"/> <Tag Name="Practice" Level="2"/> </Tags>
+	<ShadowSize>
+		<x>1</x>
+		<y>0.3</y>
+	</ShadowSize>
+	<ColliderKind>ThrowOver</ColliderKind>
+	<Collider>
+		<Data>
+		[7,5],
+		[1,1],
+		</Data>
+		<Offset>
+			<y>0.5</y>
+			<x>0.5</x>
+		</Offset>
+		<WorkOffset>
+			<li Index="0"  X="0.14" Y="-0.29" Z="-0.5" Ang="180"/>
+			<li Index="1"  X="-0.16" Y="-0.29" Z="-0.5" Ang="180"/>
+		</WorkOffset>
+	</Collider>
+	
+	<Building>
+		<RoomKind>BedRoom</RoomKind>
+		<IsBed>1</IsBed>
+		<OwnerCount>2</OwnerCount>
+		<HelperClass>BuildingHelperBed</HelperClass>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<BePackage>1</BePackage>
+		<RestEffectiveness>1.8</RestEffectiveness> <PracticeEffectiveness>0.6</PracticeEffectiveness> <BeMade>
+			<WorkToMake>60</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>80</CostStuffCount>
+		</BeMade>
+		<SnowRenderData>
+			<x>2.8</x>
+			<y>3.75</y>
+			<z>1.5</z>
+		</SnowRenderData>
+	</Building>
+	</ThingDef>
+
+
+
+
+	<ThingDef Type="Building" Name="S_XICHUANG3" Parent="FurnitureBase">
+	<TexPath>Spr\Building\xichuang3.png</TexPath>
+	<TexScale>0.5</TexScale>
+	<ThingName>**Giường Cưới Đa Nhân** (Đại Gia Đa Thê/Phu)</ThingName>	
+	<Desc>Một chiếc giường lớn, **thích hợp cho những ai có nhiều hơn một người phối ngẫu sử dụng** (Giường này là "sân chơi" rồi!).</Desc>
+	<Tags>
+		<Tag Name="Sleep" Level="4"/> <Tag Name="Practice" Level="2"/>
+	</Tags>
+	<ShadowSize>
+		<x>1</x>
+		<y>0.3</y>
+	</ShadowSize>
+	<ColliderKind>ThrowOver</ColliderKind>
+	<Collider>
+		<Data>
+		[5,5,5,7,5,5,5],
+		[1,1,1,1,1,1,1],
+		</Data>
+		<Offset>
+			<y>-0.05</y>
+			<x>0</x>
+		</Offset>
+		<WorkOffset>
+			<li Index="0"  X="0.14" Y="0.3" Z="-0.5" Ang="180"/>
+			<li Index="1"  X="0" Y="0.3" Z="-0.5" Ang="180"/>
+			<li Index="2"  X="0.9" Y="0.3" Z="-0.5" Ang="180"/>
+			<li Index="3"  X="-0.9" Y="1" Z="-0.5" Ang="180"/>
+			<li Index="4"  X="1.5" Y="0.3" Z="-0.5" Ang="180"/>
+			<li Index="5"  X="-1.5" Y="0.3" Z="-0.5" Ang="180"/>
+			<li Index="6"  X="1.8" Y="0.3" Z="-0.5" Ang="180"/>
+		</WorkOffset>
+	</Collider>
+	
+	<Building>
+		<RoomKind>BedRoom</RoomKind>
+		<IsBed>1</IsBed>
+		<OwnerCount>7</OwnerCount> <HelperClass>BuildingHelperBed</HelperClass>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<BePackage>1</BePackage>
+		<RestEffectiveness>2</RestEffectiveness> <PracticeEffectiveness>0.8</PracticeEffectiveness> <BeMade>
+			<WorkToMake>500</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>300</CostStuffCount>
+		</BeMade>
+		<SnowRenderData>
+			<x>2.8</x>
+			<y>3.75</y>
+			<z>1.5</z>
+		</SnowRenderData>
+	</Building>
+	</ThingDef>	
+	
+
+	<ThingDef Type="Building" Name="S_YINGER" Parent="OrnamentBase">
+	<TexPath>Spr\Building\yinger.png</TexPath>
+	<TexScale>0.4</TexScale>
+	<ThingName>**Bàn Nuôi Dưỡng Trẻ Sơ Sinh** (Nơi "Ép Cấp" em bé)</ThingName>	
+	<Tags>
+	</Tags>
+	<ColliderKind>NoPass</ColliderKind>
+	<Collider>
+		<Data>
+		[1,1],
+		[1,1],
+		</Data>
+		<Offset>
+			<y>0</y>
+			<x>0</x>
+		</Offset>
+	</Collider>
+	<Building>
+		<BePackage>0</BePackage>
+		<BeMade>
+			<WorkToMake>250</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>200</CostStuffCount>
+		</BeMade>		
+	</Building>
+	<StoryBnts>
+		<li Name="Nuôi Dưỡng" Desc="Nuôi dưỡng khả năng của trẻ sơ sinh. (Ép học từ nhỏ!)" Story="Story_YingEr" Cost="30" Icon="res/Sprs/ui/icon_hand" Appoint="3"/>
+	</StoryBnts>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="S_ZHUAZHOU" Parent="OrnamentBase">
+	<TexPath>Spr\Building\zhuazhou.png</TexPath>
+	<TexScale>0.38</TexScale>
+	<ThingName>**Bàn Bốc Thăm (Bốc Quẻ) Trẻ Sơ Sinh** (Gieo quẻ tương lai)</ThingName>	
+	<Tags>
+	</Tags>
+	<ColliderKind>NoPass</ColliderKind>
+	<Collider>
+		<Data>
+		[1,1,1,1],
+		[1,1,2,1],
+		</Data>
+		<Offset>
+			<y>0</y>
+			<x>0</x>
+		</Offset>
+	</Collider>
+	<Building>
+		<BePackage>0</BePackage>
+		<BeMade>
+			<WorkToMake>250</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>200</CostStuffCount>
+		</BeMade>		
+	</Building>
+	<StoryBnts>
+		<li Name="Bốc Thăm" Desc="Bốc quẻ tương lai cho em bé." Story="Story_ZhuaZhou" Cost="30" Icon="res/Sprs/ui/icon_hand" Appoint="3"/>
+	</StoryBnts>
+	</ThingDef>
+
+	<ThingDef Type="Building" Name="S_HAITONG" Parent="OrnamentBase">
+	<TexPath>Spr\Building\haitong.png</TexPath>
+	<TexScale>0.38</TexScale>
+	<ThingName>**Bàn Nuôi Dưỡng Trẻ Con** (Bắt đầu học chữ)</ThingName>	
+	<Tags>
+	</Tags>
+	<ColliderKind>NoPass</ColliderKind>
+	<Collider>
+		<Data>
+		[1,1,1,1],
+		[1,1,2,1],
+		</Data>
+		<Offset>
+			<y>0</y>
+			<x>0</x>
+		</Offset>
+	</Collider>
+	<Building>
+		<BePackage>0</BePackage>
+		<BeMade>
+			<WorkToMake>250</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>200</CostStuffCount>
+		</BeMade>		
+	</Building>
+	<StoryBnts>
+		<li Name="Nuôi Dưỡng" Desc="Nuôi dưỡng khả năng của trẻ con. (Tiếp tục ép học!)" Story="Story_HaiTong1" Cost="30" Icon="res/Sprs/ui/icon_hand" Appoint="3"/>
+	</StoryBnts>
+	</ThingDef>
+
+	<ThingDef Type="Building" Name="S_SHAONIAN" Parent="OrnamentBase">
+	<TexPath>Spr\Building\shaonian.png</TexPath>
+	<TexScale>0.4</TexScale>
+	<ThingName>**Bàn Nuôi Dưỡng Thiếu Niên** (Học làm người lớn)</ThingName>	
+	<Tags>
+	</Tags>
+	<ColliderKind>NoPass</ColliderKind>
+	<Collider>
+		<Data>
+		[1,1],
+		[1,1],
+		</Data>
+		<Offset>
+			<y>0</y>
+			<x>0</x>
+		</Offset>
+	</Collider>
+	<Building>
+		<BePackage>0</BePackage>
+		<BeMade>
+			<WorkToMake>250</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>200</CostStuffCount>
+		</BeMade>		
+	</Building>
+	<StoryBnts>
+		<li Name="Nuôi Dưỡng" Desc="Nuôi dưỡng khả năng của thiếu niên. (Khổ thân, vẫn phải học!)" Story="Story_ShaoNian" Cost="30" Icon="res/Sprs/ui/icon_hand" Appoint="3"/>
+	</StoryBnts>
+	</ThingDef>
+
+
+	<ThingDef Type="Building" Name="S_TML" Parent="ProductionBase">
+	<TexPath>Spr\Building\TML.png</TexPath>
+	<Desc>Luân Hồi Bàn (Thiên Mệnh Luân) tính toán hết thảy thiên mệnh trong thế gian.</Desc>
+	<TexScale>1</TexScale>
+	<SelectAble>1</SelectAble>
+	<ThingName>**Luân Hồi Bàn** (Bộ Phát Hiện Thiên Mệnh)</ThingName>	
+	<ColliderKind>NoPass</ColliderKind>
+	<Collider>
+		<Data>
+		[1,1],
+		[1,5],
+		</Data>
+		<Offset>
+			<y>0</y>
+			<x>0.48</x>
+		</Offset>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="1"/>
+		</WorkOffset>
+	</Collider>
+	<Building>
+		<NoFengshui>1</NoFengshui>
+		<NoFight>1</NoFight>
+		<BePackage>0</BePackage>
+		<WorkAnimation>produce</WorkAnimation>
+		<CanMakeRoom>0</CanMakeRoom>
+		<BeMade>
+			<WorkToMake>1000</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>500</CostStuffCount>
+		</BeMade>
+		<ProducePriority>1</ProducePriority>
+		<ProduceKind>Handwork</ProduceKind>
+		<Produces>
+			<Produce>
+				<ThingDef>Item_HuanShou</ThingDef>
+				<Display>Cờ Triệu Hồi Quái Thú Bát Hoang</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_BYT</ThingDef>
+				<Display>**Bao Cao Su** (Chắc là để bảo vệ "thần khí" khi song tu)</DisplayName>
+				<Count>1</Count>
+			</Produce>
+		</Produces>		
+	</Building>
+	<StoryBnts>
+		<li Name="Thiên Mệnh" Desc="Sử dụng khả năng của Luân Hồi Bàn." Story="Story_TML" Cost="8" Icon="res/Sprs/ui/icon_hand" Appoint="3"/>
+	</StoryBnts>
+	</ThingDef>
+
+
+	<ThingDef Type="Building" Name="S_GEY" Parent="OrnamentBase">
+	<TexPath>Spr\Building\GEY.png</TexPath>
+	<TexScale>1</TexScale>
+	<ThingName>**Cô Nhi Viện** (Trạm trung chuyển "Cục Nợ")</ThingName>	
+	<Desc>Tính năng liên kết với mod **[Tu Chân Chat Group]**. Người chơi có thể chọn **có bỏ rơi đứa trẻ mới sinh hay không**; nếu bỏ rơi, đứa bé sẽ vào danh sách **cô nhi viện** để **người chơi khác nhận nuôi** (Đúng là tính năng "tuyệt vời"!).</Desc>
+	<ColliderKind>NoPass</ColliderKind>
+	<Collider>
+		<Data>
+		[0,2,1,0],
+		[1,4,1,1],
+		</Data>
+		<Offset>
+			<y>0</y>
+			<x>0.48</x>
+		</Offset>
+	</Collider>
+	<Building>
+		<BePackage>0</BePackage>
+		<BeMade>
+			<WorkToMake>800</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>300</CostStuffCount>
+		</BeMade>
+	</Building>
+	<StoryBnts>
+		<li Name="Nhận Nuôi" Desc="Có thể nhận nuôi trẻ mồ côi bị các môn phái khác bỏ rơi." Story="Story_GEY" Cost="15" Icon="res/Sprs/ui/icon_hand" Appoint="3"/>
+	</StoryBnts>
+	</ThingDef>
+	
+
+
+</List></ThingDefs>

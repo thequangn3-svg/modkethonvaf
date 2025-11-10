@@ -1,0 +1,206 @@
+<ModifierDefs><List>
+	<Modifier Name="YingErShi" Type="Normal">
+		<DisplayName>**Tè bậy/Ỉa bậy ngoài đường** (Đẳng cấp: Trẻ Sơ Sinh)</DisplayName>
+		<LuaClassName>YINGERSHI</LuaClassName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier> 
+	
+	<Modifier Name="NewMan" Type="Normal">
+		<DisplayName>**Tân Binh - Đực** (Chân ướt chân ráo)</DisplayName>
+		<NpcModPath>man/man.FBX</NpcModPath>
+		<ModScale>0.3</ModScale>
+		<MaxStack>1</MaxStack>
+		<Duration>600</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier>
+
+	<Modifier Name="NewWoMan" Type="Normal">
+		<DisplayName>**Tân Binh - Cái** (Lính mới tò te)</DisplayName>
+		<NpcModPath>woman/woman.FBX</NpcModPath>
+		<ModScale>0.3</ModScale>
+		<MaxStack>1</MaxStack>
+		<Duration>600</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier>
+
+	<Modifier Name="TimeCold" Type="Normal">
+		<DisplayName>**Thời gian Ủ** (Cấm có đẻ/nuôi liên tục!)</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+	</Modifier> 
+
+
+	<Modifier Name="LunHui_God2" Type="Normal">
+		<DisplayName>**Chuyển Thế Chân Tiên** (VIP Pro max, không cần nạp)</DisplayName>
+		<Desc>Ông/bà này kiếp trước là **Chân Tiên tại thế**. Đã tu luyện thì chỉ có max ping!\n**Năm chỉ số cơ bản** (Ngũ Duy) **+1** (Ngầu!)\n**Chỉ số Hạnh Phúc** cơ bản **+30** (Sống lạc quan vãi)\n**Chỉ số Tâm Lý** cơ bản **+15** (Luôn giữ cái đầu lạnh)\n**Tốc độ Tu Luyện +100%** (Tăng gấp đôi, khỏi cần cày đêm)</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<BaseFive>1,1,1,1,1</BaseFive>
+		<Properties>
+			<li Name="BaseEmotionAddV" AddV="30"/>
+			<li Name="MindStateBaseValue" AddV="15"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="1"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="LunHui_God" Type="Normal">
+		<DisplayName>**Chuyển Thế Nguyên Thần** (Đại gia cấp 2, cũng khủng đấy)</DisplayName>
+		<Desc>Ông/bà này kiếp trước từng tu lên tới **Nguyên Thần kỳ** (Cũng gần thành tiên rồi).\n**Năm chỉ số cơ bản + 0.5** (Nửa điểm cũng là điểm!)\n**Chỉ số Hạnh Phúc** cơ bản **+30** (Vẫn vui vẻ dù không là Chân Tiên)\n**Chỉ số Tâm Lý** cơ bản **+10** (Khá bình tĩnh)\n**Tốc độ Tu Luyện +50%** (Nửa tốc độ của VIP Pro max)</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<BaseFive>0.5,0.5,0.5,0.5,0.5</BaseFive>
+		<Properties>
+			<li Name="BaseEmotionAddV" AddV="30"/>
+			<li Name="MindStateBaseValue" AddV="10"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.5"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="LunHui_Dan2" Type="Normal">
+		<DisplayName>**Chuyển Thế Kim Đan** (Khá khẩm hơn người thường)</DisplayName>
+		<Desc>Ông/bà này kiếp trước từng tu lên tới **Kim Đan kỳ** (Vẫn còn là người, nhưng sắp không phải rồi).\n**Năm chỉ số cơ bản** **tăng nhẹ +0.2** (Có còn hơn không!)\n**Chỉ số Hạnh Phúc** cơ bản **+30** (Vẫn rất lạc quan)\n**Chỉ số Tâm Lý** cơ bản **+10**\n**Tốc độ Tu Luyện +30%** (Đủ để vượt mặt lính mới)</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<BaseFive>0.2,0.2,0.2,0.2,0.2</BaseFive>
+		<Properties>
+			<li Name="BaseEmotionAddV" AddV="30"/>
+			<li Name="MindStateBaseValue" AddV="10"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.3"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="LunHui_Dan1" Type="Normal">
+		<DisplayName>**Chuyển Thế Kết Đan** (Chỉ số tinh thần là chính)</DisplayName>
+		<Desc>Ông/bà này kiếp trước từng tu lên tới **Kết Đan kỳ** (Mới làm quen với "Đan" thôi).\n**Chỉ số Hạnh Phúc** cơ bản **+20**\n**Chỉ số Tâm Lý** cơ bản **+5**</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="BaseEmotionAddV" AddV="20"/>
+			<li Name="MindStateBaseValue" AddV="5"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="LunHui_Qi" Type="Normal">
+		<DisplayName>**Chuyển Thế Luyện Khí** (Tân binh thực sự của kiếp trước)</DisplayName>
+		<Desc>Ông/bà này kiếp trước từng tu lên tới **Luyện Khí kỳ** (Vừa mới biết hít thở khí trời).\n**Chỉ số Hạnh Phúc** cơ bản **+10** (Vui vì ít ra cũng được tu luyện)</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="BaseEmotionAddV" AddV="10"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="WU_GOD" Type="Normal">
+		<DisplayName>**Di Truyền Vô Thuộc Tính - Chân Tiên** (Bị "bóp" ngay từ đầu)</DisplayName>
+		<Desc>Bố mẹ là Chân Tiên Vô Thuộc Tính, nên được "thừa kế" gen.\n**Đạo Hạnh giảm 20 điểm** (Khởi đầu âm lịch!)\n**Năm chỉ số cơ bản + 0.5** (Vớt vát lại)\n**Chỉ số Hạnh Phúc** cơ bản **+15**\n**Chỉ số Tâm Lý** cơ bản **+5**\n**Tốc độ Tu Luyện +50%**</Desc>
+		<MaxStack>2</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<BaseFive>0.5,0.5,0.5,0.5,0.5</BaseFive>
+		<Properties>
+			<li Name="AbilityLvAddV" AddV="-20"/>
+			<li Name="BaseEmotionAddV" AddV="15"/>
+			<li Name="MindStateBaseValue" AddV="5"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.5"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="JIN_GOD" Type="Normal">
+		<DisplayName>**Di Truyền Kim Thuộc Tính - Chân Tiên** (Bậc thầy chơi đồ)</DisplayName>
+		<Desc>Bố mẹ là Chân Tiên Kim Thuộc Tính, nên được "thừa kế" gen.\n**Tăng thêm một ô Pháp Bảo** (Đem theo đồ chơi nhiều hơn!)\n**Năm chỉ số cơ bản + 0.5**\n**Chỉ số Hạnh Phúc** cơ bản **+15**\n**Chỉ số Tâm Lý** cơ bản **+5**\n**Tốc độ Tu Luyện +50%**</Desc>
+		<MaxStack>2</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<BaseFive>0.5,0.5,0.5,0.5,0.5</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoNum" AddV="1"/>
+			<li Name="BaseEmotionAddV" AddV="15"/>
+			<li Name="MindStateBaseValue" AddV="5"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.5"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="MU_GOD" Type="Normal">
+		<DisplayName>**Di Truyền Mộc Thuộc Tính - Chân Tiên** (Thanh niên "vô tội" hơn)</DisplayName>
+		<Desc>Bố mẹ là Chân Tiên Mộc Thuộc Tính, nên được "thừa kế" gen.\n**Thiên Khiển giảm 10 điểm** (Ít bị trời đánh hơn!)\n**Năm chỉ số cơ bản + 0.5**\n**Chỉ số Hạnh Phúc** cơ bản **+15**\n**Chỉ số Tâm Lý** cơ bản **+5**\n**Tốc độ Tu Luyện +50%**</Desc>
+		<MaxStack>2</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<BaseFive>0.5,0.5,0.5,0.5,0.5</BaseFive>
+		<Properties>
+			<li Name="GodPenaltyAddV" AddV="-10"/>
+			<li Name="BaseEmotionAddV" AddV="15"/>
+			<li Name="MindStateBaseValue" AddV="5"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.5"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="SHUI_GOD" Type="Normal">
+		<DisplayName>**Di Truyền Thủy Thuộc Tính - Chân Tiên** (Bình chứa Linh Khí di động)</DisplayName>
+		<Desc>Bố mẹ là Chân Tiên Thủy Thuộc Tính, nên được "thừa kế" gen.\n**Tăng 180 điểm Linh Khí tối đa** (Đầy bình là ấm bụng)\n**Năm chỉ số cơ bản + 0.5**\n**Chỉ số Hạnh Phúc** cơ bản **+15**\n**Chỉ số Tâm Lý** cơ bản **+5**\n**Tốc độ Tu Luyện +50%**</Desc>
+		<MaxStack>2</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<BaseFive>0.5,0.5,0.5,0.5,0.5</BaseFive>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="180"/>
+			<li Name="BaseEmotionAddV" AddV="15"/>
+			<li Name="MindStateBaseValue" AddV="5"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.5"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="HUO_GOD" Type="Normal">
+		<DisplayName>**Di Truyền Hỏa Thuộc Tính - Chân Tiên** (Tên lửa đẩy tốc độ)**</DisplayName>
+		<Desc>Bố mẹ là Chân Tiên Hỏa Thuộc Tính, nên được "thừa kế" gen.\n**Năm chỉ số cơ bản + 0.5**\n**Chỉ số Hạnh Phúc** cơ bản **+15**\n**Chỉ số Tâm Lý** cơ bản **+5**\n**Tốc độ Tu Luyện +120%** (Anh đây đốt cháy giai đoạn!)</Desc>
+		<MaxStack>2</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<BaseFive>0.5,0.5,0.5,0.5,0.5</BaseFive>
+		<Properties>
+			<li Name="BaseEmotionAddV" AddV="15"/>
+			<li Name="MindStateBaseValue" AddV="5"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="1.2"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TU_GOD" Type="Normal">
+		<DisplayName>**Di Truyền Thổ Thuộc Tính - Chân Tiên** (Siêu Bão Giáp)</DisplayName>
+		<Desc>Bố mẹ là Chân Tiên Thổ Thuộc Tính, nên được "thừa kế" gen.\n**Tăng cường Sức Mạnh Khiên/Giáp** (Đánh không thủng!)\n**Năm chỉ số cơ bản + 0.5**\n**Chỉ số Hạnh Phúc** cơ bản **+15**\n**Chỉ số Tâm Lý** cơ bản **+5**\n**Tốc độ Tu Luyện +50%**</Desc>
+		<MaxStack>2</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<BaseFive>0.5,0.5,0.5,0.5,0.5</BaseFive>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.4"/>
+			<li Name="BaseEmotionAddV" AddV="15"/>
+			<li Name="MindStateBaseValue" AddV="5"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.5"/>
+		</Properties>
+	</Modifier> 
+
+
+</List></ModifierDefs>

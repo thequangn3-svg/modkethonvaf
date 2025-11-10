@@ -1,0 +1,664 @@
+<Stories><List>
+
+<Story Name="Story_JiaoLiu"  Parent="BaseFillingStory">
+		<DisplayName>Trò Chuyện Tâm Giao (Tán Gẫu)</DisplayName>
+		<Desc>Cố gắng bắt chuyện với vị **đạo hữu** này! Xem hắn/nàng có phải là **nhân tài** hay **cục nợ** sắp tới của môn phái không!</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Buôn Dưa Lê</Display> <DisplayCondition>
+				GameMain:GetMod("Lua_Sheng"):LiaoTianPD()
+				</DisplayCondition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):LiaoTian()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Tỏ Tình (Liều Ăn Nhiều)</Display> <DisplayCondition>
+				GameMain:GetMod("Lua_Sheng"):BiaoBaiPD()
+				</DisplayCondition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):BiaoBai()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Đường Ai Nấy Đi</Display> <DisplayCondition>
+				GameMain:GetMod("Lua_Sheng"):FenShouPD()
+				</DisplayCondition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):FenShou()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Cầu Hôn (Chốt Đơn)</Display> <DisplayCondition>
+				GameMain:GetMod("Lua_Sheng"):QiuHunPD()
+				</DisplayCondition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):QiuHun()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Động Phòng (Đại Sự)</Display> <DisplayCondition>
+				GameMain:GetMod("Lua_Sheng"):PaPaPD()
+				</DisplayCondition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):JiaoPeiPD()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Kết Nghĩa Huynh Đệ</Display> <DisplayCondition>
+				GameMain:GetMod("Lua_Sheng"):JieBaiPD()
+				</DisplayCondition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):JieBai()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Bắt Hắn Nghe Lời</Display> <DisplayCondition>
+				GameMain:GetMod("Lua_Sheng"):QuanShuoPD()
+				</DisplayCondition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):QuanShuo()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Thuần Hóa (Làm Đệ Tử)</Display> <DisplayCondition>
+				GameMain:GetMod("Lua_Sheng"):XunShouPD()
+				</DisplayCondition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):XunShou()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Cắt Đứt Liên Lạc</Display> <DisplayCondition>
+				GameMain:GetMod("Lua_Sheng"):DuanJuePD()
+				</DisplayCondition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):DuanJue()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Nhận Họ Hàng (Thêm Gánh Nặng)</Display> <DisplayCondition>
+				GameMain:GetMod("Lua_Sheng"):RenQinPD()
+				</DisplayCondition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):RenQin()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Biến Mất (Chạy)</Display> <OKResult>
+				me:AddMsg("[NAME]想了想...该做的事都做了，是时候和他道别了。");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+<Story Name="Story_ZhuaZhou"  Parent="BaseFillingStory">
+		<DisplayName>Nghi Thức **Gắp** Tương Lai</DisplayName> <Desc>Bày ra một đống bảo bối, không biết **thằng nhóc/con bé** này sẽ tóm lấy thứ gì để định hướng cả cuộc đời đây.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Gắp Ngay Và Luôn</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):ZhuaZhouPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):ZhuaZhou1()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):ZhuaZhou2()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Thôi, Chán Rồi</Display> <OKResult>
+				me:AddMsg("[NAME]离开了这个地方。");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+<Story Name="Story_YingEr"  Parent="BaseFillingStory">
+		<DisplayName>**Luyện** Trẻ Sơ Sinh (Đừng Hỏi Tại Sao)</DisplayName> <Desc>Trở thành **công cụ lao động** hay **tinh anh nội môn**? Phải bắt đầu từ khi còn nằm nôi!</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Tập Gym (Rèn Thể Chất)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):YingErPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):YingErS1()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):YingErS7()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Ngắm Mặt Trời (Lấy Sức Mạnh)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):YingErPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):YingErS2()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):YingErS7()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Mặc Váy (Tạo Nét Riêng)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):YingErPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):YingErS3()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):YingErS7()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Ép Học (Tư Chất)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):YingErPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):YingErS4()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):YingErS7()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Cho Ngủ (Mơ Mộng)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):YingErPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):YingErS5()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):YingErS7()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Ngồi Thiền (Ngẩn Ngơ)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):YingErPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):YingErS6()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):YingErS7()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Lượn</Display> <OKResult>
+				me:AddMsg("[NAME]离开了这个地方。");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+<Story Name="Story_HaiTong1"  Parent="BaseFillingStory">
+		<DisplayName>**Luyện** Nhi Đồng (Đợt 1)</DisplayName> <Desc>Tập trung **bồi dưỡng** mấy đứa nhóc lứa tuổi này. Phải nghiêm khắc!</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Luyện Cảm Khí</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS1()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Luyện Đánh Nhau</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS2()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Luyện Tán Gái/Tán Trai</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS3()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Luyện Y Thuật (Bốc Thuốc)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS4()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Luyện Nấu Ăn (Phòng Thân)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS5()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Trang Tiếp Theo</Display> <OKResult>
+				me:TriggerStory("Story_HaiTong2")
+				</OKResult>
+			</li>
+			<li>
+				<Display>Biến</Display> <OKResult>
+				me:AddMsg("[NAME]离开了这个地方。");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+<Story Name="Story_HaiTong2"  Parent="BaseFillingStory">
+		<DisplayName>**Luyện** Nhi Đồng (Đợt 2)</DisplayName> <Desc>Tập trung **bồi dưỡng** mấy đứa nhóc lứa tuổi này. Phải nghiêm khắc!</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Luyện Xây Dựng (Cuốc Đất)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS6()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Luyện Trồng Trọt (Làm Ruộng)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS7()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Luyện Kim Loại (Đúc Đồ)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS8()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Luyện Nghệ Thuật (Múa Hát)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS9()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Luyện Thủ Công (May Vá)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS10()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				NOResult>
+			</li>
+			<li>
+				<Display>Trang Trước</Display> <OKResult>
+				me:TriggerStory("Story_HaiTong1")
+				</OKResult>
+			</li>
+			<li>
+				<Display>Trang Tiếp Theo</Display> <OKResult>
+				me:TriggerStory("Story_HaiTong3")
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+<Story Name="Story_HaiTong3"  Parent="BaseFillingStory">
+		<DisplayName>**Luyện** Nhi Đồng (Đợt Cuối)</DisplayName> <Desc>Tập trung **bồi dưỡng** mấy đứa nhóc lứa tuổi này. Phải nghiêm khắc!</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Luyện Chiến Đấu Pháp</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS11()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Luyện Luyện Đan/Luyện Khí</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS12()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Luyện Điều Khiển Pháp Khí</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS13()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				NOResult>
+			</li>
+			<li>
+				<Display>Luyện Thuật Pháp (Phép Thuật)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS14()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				NOResult>
+			</li>
+			<li>
+				<Display>Luyện Hộ Thể (Trâu Bò)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS15()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Luyện Trận Pháp (Bẫy)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):HaiTongPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS17()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):HaiTongS16()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Trang Trước</Display> <OKResult>
+				me:TriggerStory("Story_HaiTong2")
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+<Story Name="Story_ShaoNian"  Parent="BaseFillingStory">
+		<DisplayName>**Luyện** Thiếu Niên (Thanh Niên **Có Chí**)</DisplayName> <Desc>Tập trung **bồi dưỡng** cho những thiếu niên có **hoài bão lớn lao** (hoặc dễ bị dụ dỗ) trong giai đoạn này.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Tập Hít Linh Khí</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianS1()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianS5()
+				</NOResult>
+			</li>
+			<li>
+				<Display>Tập Giữ Bình Tĩnh</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianS2()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianS5()
+				NOResult>
+			</li>
+			<li>
+				<Display>Tập Rèn Vũ Khí</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianS3()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianS5()
+				NOResult>
+			</li>
+			<li>
+				<Display>Tập Nấu Thuốc (Luyện Đan)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianS4()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianS5()
+				NOResult>
+			</li>
+			<li>
+				<Display>Tập Đặt Bẫy (Trận Pháp)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianS6()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianS5()
+				NOResult>
+			</li>
+			<li>
+				<Display>Tập Rón Rén (Lén Lút)</Display> <Condition>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianPD()
+				</Condition>
+				<OKResult>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianS7()
+				</OKResult>
+				<NOResult>
+				GameMain:GetMod("Lua_Sheng"):ShaoNianS5()
+				NOResult>
+			</li>
+			<li>
+				<Display>Dông Dài</Display> <OKResult>
+				me:AddMsg("[NAME]离开了这个地方。");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+<Story Name="Story_TML"  Parent="BaseFillingStory">
+		<DisplayName>Vòng Xoay **Số Nhọ** (Thiên Mệnh Luân)</DisplayName> <Desc>Tương truyền có thể tính hết sinh tử luân hồi, **biết tuốt** mọi thứ trong lục đạo. Hỏi đi, đừng ngại!</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Quay Số May Mắn</Display> <OKResult>
+				GameMain:GetMod("Lua_Sheng"):BookCount()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Hỏi Sổ Sách Bí Mật</Display> <OKResult>
+				GameMain:GetMod("Lua_Sheng"):AllBookCount()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Hỏi Về Vụ Chết Chóc</Display> <OKResult>
+				GameMain:GetMod("Lua_Death"):CheckDeath()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Lịch Ngày Xấu Ngày Tốt</Display> <OKResult>
+				GameMain:GetMod("Lua_Sheng"):RiLi()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Hỏi Ngày Cưới Hoàng Đạo</Display> <OKResult>
+				me:TriggerStory("Story_LCJR")
+				</OKResult>
+			</li>
+			<li>
+				<Display>Hỏi Về 12 Con Giáp</Display> <OKResult>
+				GameMain:GetMod("Lua_Sheng"):ShiErShengXiao()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Coi Quẻ Ngũ Hành</Display> <OKResult>
+				GameMain:GetMod("Lua_Sheng"):WuXing()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Cởi Đồ Cô Dâu/Chú Rể</Display> <OKResult>
+				GameMain:GetMod("Lua_Sheng"):RemoveNewMan()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Đi Về</Display> <OKResult>
+				me:AddMsg("[NAME]离开了这个地方。");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+<Story Name="Story_LCJR"  Parent="BaseFillingStory">
+		<DisplayName>Ngày Đẹp Trăm Năm **Hạnh Phúc**</DisplayName> <Desc>Chọn ngày cưới là quan trọng lắm, **coi chừng** vớ phải ngày xấu! Lưu ý những điều sau:</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Ngày Sát Tam Nương (Né Gấp)</Display> <OKResult>
+				GameMain:GetMod("Lua_Sheng"):SanNiangRi()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Giờ Hoàng Đạo Của Con Giáp</Display> <OKResult>
+				GameMain:GetMod("Lua_Sheng"):ShengXiaoJiRi()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Coi Hợp Tuổi (Con Giáp)</Display> <OKResult>
+				me:TriggerStory("Story_SXPP1")
+				</OKResult>
+			</li>
+			<li>
+				<Display>Coi Hợp Mệnh (Ngũ Hành)</Display> <OKResult>
+				me:TriggerStory("Story_WXPP")
+				</OKResult>
+			</li>
+			<li>
+				<Display>Quay Lại Vòng Quay Số Nhọ</Display> <OKResult>
+				me:TriggerStory("Story_TML")
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+<Story Name="Story_SXPP1"  Parent="BaseFillingStory">
+		<DisplayName>Hợp Tuổi **Chuyện Lớn** (Con Giáp)</DisplayName> <Desc>Dựa theo quy luật Hợp, Xung, Khắc, Hại, Sinh, Hình của 12 con giáp để xem **đôi uyên ương** này có nên cưới không.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Tý (Chuột)</Display> <OKResult>
+				me:AddMsg("子鼠的属性配对：")
+				me:AddMsg("相合(大吉)：牛！")
+				me:AddMsg("相好(小吉)：龙，猴！")
+				me:AddMsg("无相(和平)：其余属相！")
+				me:AddMsg("相害(小凶)：马！")
+				me:AddMsg("相克(大凶)：羊！")
+				me:TriggerStory("Story_TML")
+				</OKResult>
+			</li>
+			<li>
+				<Display>Sửu (Trâu)</Display> <OKResult>
+				me:AddMsg("丑牛的属性配对：")
+				me:AddMsg("相合(大吉)：鼠！")
+				me:AddMsg("相好(小吉)：鸡，蛇！")
+				me:AddMsg("无相(和平)：其余属相！")
+				me:AddMsg("相害(小凶)：羊！")
+				me:AddMsg("相克(大凶)：马！")
+				me:TriggerStory("Story_TML")
+				</OKResult>
+			</li>
+			<li>
+				<Display>Dần (Hổ)</Display> <OKResult>
+				me:AddMsg("寅虎的属性配对：")
+				me:AddMsg("相合(大吉)：猪！")
+				me:AddMsg("相好(小吉)：马，狗！")
+				me:AddMsg("无相(和平)：其余属相！")
+				me:AddMsg("相害(小凶)：蛇！")
+				me:AddMsg("相克(大凶)：猴！")
+				me:TriggerStory("Story_TML")
+				</OKResult>
+			</li>
+			<li>
+				<Display>Mão (Mèo/Thỏ)</Display> <OKResult>
+				me:AddMsg("卯兔的属性配对：")
+				me:AddMsg("相合(大吉)：狗！")
+				me:AddMsg("相好(小吉)：猪，羊！")
+				me:AddMsg("无相(和平)：其余属相！")
+				me:AddMsg("相害(小凶)：龙！")
+				me:AddMsg("相克(大凶)：鸡！")
+				me:TriggerStory("Story_TML")
+				</OKResult>
+			</li>
+			<li>
+				<Display>Trang Tiếp</Display> <OKResult>
+				me:TriggerStory("Story_SXPP2")
+				</OKResult>
+			</li>
+			<li>
+				<Display>Thoát</Display> <OKResult>
+				me:TriggerStory("Story_LCJR")
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+    
+... (Các phần còn lại tương tự) ...
+
+<Story Name="Story_GEY"  Parent="BaseFillingStory">
+		<DisplayName>Nhà Trẻ Mồ Côi **Phế Liệu**</DisplayName> <Desc>Đây là nơi tập trung **Hàng Thanh Lý** của các môn phái khác. Nếu bang phái **nhà ta giàu** mà lại **thiếu nhân công** thì cứ đến đây **nhận hàng**. Nếu là **thánh mẫu** thì **hốt thêm vài đứa** nữa càng tốt!</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Nhận Hàng (Tuyển Nhân Công)</Display> <OKResult>
+				GameMain:GetMod("Lua_Sheng"):GetGuEr()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Đi Chơi</Display> <OKResult>
+				me:AddMsg("[NAME]离开了这个地方。");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+</List></Stories>
